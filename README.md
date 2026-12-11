@@ -1,7 +1,7 @@
 # About Me
 
 - 🤙 Hello, my name is Jeremy Sibayan.
-- 👨‍💻 I'm interested in learning frontend and backend development.
+- 👨‍💻 I'm interested in compueter vision and cybersecurity.
 - 💻 I'm currently an undergraduate student studying for my Bachelor's degree in Computer Engineering @ SDSU.
 
 <!--
